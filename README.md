@@ -1,9 +1,6 @@
 <h1 align="center">Hey 👋, I'm Sowrabh</h1>
 
 
-
-<br><br><br>
-
 ## 🌐 Socials:
 <p >
   <a href="http://instagram.com/sowrabh_0" target="_blank">
