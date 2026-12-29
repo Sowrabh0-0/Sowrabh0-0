@@ -1,8 +1,6 @@
 <h1 align="center">Hey 👋, I'm Sowrabh</h1>
 
-<p align="center">
-  <img alt="Coding" width="400" src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif">
-</p>
+
 
 <br><br><br>
 
